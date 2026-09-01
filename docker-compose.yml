@@ -1,0 +1,13 @@
+version: "3.9"
+services:
+  api:
+    build: .
+    container_name: flower-recognition-api
+    ports:
+      - "8000:8000"
+    volumes:
+      - ./models:/app/models
+      - ./data:/app/data
+    environment:
+      - PYTHONUNBUFFERED=1
+
